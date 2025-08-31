@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Class Activity 3</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <link rel="icon" type="image/x-icon" href="Logo_last.png">
+
+  <style>
+    .activity {
+      width: 100%;
+      height: auto;
+      background-color: rgb(156, 225, 247);
+      display: flex;
+      justify-content: center;
+      padding-top: 25px;
+      border-radius: 2px;
+    }
+
+    .activity p {
+      font-size: 50px;
+    }
+
+    #img-area {
+      width: 40%;
+    }
+
+    #content-area {
+      width: 60%;
+    }
+
+    #heading {
+      font-family: Harrington;
+      font-size: 36px;
+      font-weight: bolder;
+      color: maroon;
+    }
+   
+
+    table,
+    th,
+    td {
+      border: 2px solid black;
+      padding: 12px;
+      font-size: 29px;
+    }
+    th{
+      font-size: 1.2rem;
+    }
+    td{
+      font-size: 1.3rem;
+    }
+    .modal{
+      width: 100%;
+    }
+
+    .modal-body {
+      font-size: 1.5rem;
+    }
+    .modal-dialog {
+        max-width: 900px; /* Adjust the width as needed */
+    }
+    .revision{
+      .btn {
+            background: linear-gradient(135deg, #96C9F4, #5B9BD5); /* Light blue gradient */
+            border: none;
+            border-radius: 5px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2), 
+                        -5px -5px 15px rgba(255, 255, 255, 0.5);
+            color: white; /* White text for contrast */
+            font-weight: bold;
+            padding: 2% 5%; /* Added padding for a larger button */
+            font-size: 16px; /* Increased font size */
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3), 
+                        -2px -2px 10px rgba(255, 255, 255, 0.7);
+            transform: translateY(-3px); /* Lift effect on hover */
+        }
+        .btn:active {
+            box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.3), 
+                        inset -2px -2px 5px rgba(255, 255, 255, 0.7);
+            transform: translateY(2px); /* Pressed effect */
+        }
+    }
+  </style>
+</head>
+
+<body>
+  <audio id="sound-player11" src="./sounds/walk.mp3"></audio>
+  <audio id="sound-player12" src="./sounds/talk.mp3"></audio>
+  <audio id="sound-player13" src="./sounds/chalk.mp3"></audio>
+  <audio id="sound-player14" src="./sounds/calm.mp3"></audio>
+  <audio id="sound-player15" src="./sounds/palm.mp3"></audio>
+  <audio id="sound-player16" src="./sounds/balm.mp3"></audio>
+  <audio id="sound-player17" src="./sounds/would.mp3"></audio>
+  <audio id="sound-player18" src="./sounds/should.mp3"></audio>
+  <audio id="sound-player19" src="./sounds/could.mp3"></audio>
+
+  <audio id="sound-player21" src="./sounds/knee.mp3"></audio>
+  <audio id="sound-player22" src="./sounds/knife.mp3"></audio>
+
+
+ 
+  <audio id="cheers">
+    <source src="cheers.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="points" src="Points.mp3"></audio>
+  <audio id="fail" src="fail.mp3"></audio>
+  <div class="header" style="width:100%; box-shadow:5px 5px 10px rgb(0, 0, 0); padding-bottom:10px;">
+    <img src="Logo.png" width="5%" style="float:left; margin-top:25px; padding-left: 10px;" class="img-responsive">
+    <span> <img src="header.png" width="30%" height="auto" class="img-responsive"></span>
+  </div>
+  
+  
+
+
+  <p></p>
+  <center>
+   <h2 id="" style="color: maroon; " >What did we learn today?</h2> 
+
+  
+</center>
+
+
+ 
+<div class="container" style="font-size: 14px;">
+  <p style="font-size: 1.5rem;">
+    Silent letters are letters in words that we write but don’t say out loud. They help us spell words correctly, even though we don’t hear them when we speak.
+
+<br>Here are some important rules about “Silent Letters”:
+
+<br><b><u>Silent “L”:</u></b>
+<br>Silent "L" usually appears in:
+</p>
+
+  <ul style="font-size: 1.5rem;">
+    <li><b>-alk words</b> → like <span class="clickable-11 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Walk</span>, <span class="clickable-12 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">talk</span>, <span class="clickable-13 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Chalk</span></li>
+    <li><b>-alm words</b> → like <span class="clickable-14 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Clam</span>, <span class="clickable-15 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Palm</span>, <span class="clickable-16 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Balm</span></li>
+    <li><b>-alm words</b> → like <span class="clickable-17 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Would</span>, <span class="clickable-18 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Should</span>, <span class="clickable-19 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">Could</span></li>
+  </ul>
+  
+     <p style="font-size: 1.5rem;">
+    <b><u>Silent "K": </u></b>
+
+  </p>
+  <ul style="font-size: 1.5rem;">
+    <li><b>Rule:</b> The letter "K" is silent when it comes before "N" at the start of a word. </li>
+    <li><b>Examples:</b> <span class="clickable-21 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">knee</span> (we say "nee"), <span class="clickable-22 btn btn-primary" style="font-size: 1.4rem; color:white; margin-bottom: 3px;">knife</span> (we say "nife").</li>
+  </ul>
+
+  <br>
+  
+ 
+  <h1 class="text-warning fw-5"><u>Words that I learnt from the story</u></h1>
+  <br>
+  <p class="text-start" style="font-size: 22px;">
+      <b>Grinned:</b> Smiled broadly.<br>
+      <u>Sentence</u>: She grinned when she saw her birthday cake. <br><br>
+
+      <b>Knob:</b>  A rounded handle or control switch.<br>
+      <u>Sentence</u>: He turned the knob to open the door.<br><br>
+
+      <b>Echo:</b> A sound that reflects and repeats.<br>
+      <u>Sentence</u>: Their voices made an echo in the empty hall.
+  </p>
+  
+ 
+ 
+  
+  
+  
+  
+</div>
+
+
+  
+
+ 
+
+
+
+
+
+
+<p></p>
+<div class="container text-center ">
+  <a href="index.html" class="btn btn-primary mb-5 btn-lg text-center"
+        style="height: 50px; width: 200px; font-size: 22px;">Back</a>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player11');
+      var clickableW = document.querySelector('.clickable-11');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player12');
+      var clickableW = document.querySelector('.clickable-12');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player13');
+      var clickableW = document.querySelector('.clickable-13');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player14');
+      var clickableW = document.querySelector('.clickable-14');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player15');
+      var clickableW = document.querySelector('.clickable-15');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player16');
+      var clickableW = document.querySelector('.clickable-16');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player17');
+      var clickableW = document.querySelector('.clickable-17');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player18');
+      var clickableW = document.querySelector('.clickable-18');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player19');
+      var clickableW = document.querySelector('.clickable-19');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player21');
+      var clickableW = document.querySelector('.clickable-21');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player22');
+      var clickableW = document.querySelector('.clickable-22');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player23');
+      var clickableW = document.querySelector('.clickable-23');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player24');
+      var clickableW = document.querySelector('.clickable-24');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player25');
+      var clickableW = document.querySelector('.clickable-25');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player26');
+      var clickableW = document.querySelector('.clickable-26');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player27');
+      var clickableW = document.querySelector('.clickable-27');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player28');
+      var clickableW = document.querySelector('.clickable-28');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player29');
+      var clickableW = document.querySelector('.clickable-29');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player210');
+      var clickableW = document.querySelector('.clickable-210');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player211');
+      var clickableW = document.querySelector('.clickable-211');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    
+
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player31');
+      var clickableW = document.querySelector('.clickable-31');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player32');
+      var clickableW = document.querySelector('.clickable-32');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player33');
+      var clickableW = document.querySelector('.clickable-33');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player34');
+      var clickableW = document.querySelector('.clickable-34');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player35');
+      var clickableW = document.querySelector('.clickable-35');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player36');
+      var clickableW = document.querySelector('.clickable-36');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player37');
+      var clickableW = document.querySelector('.clickable-37');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player38');
+      var clickableW = document.querySelector('.clickable-38');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player39');
+      var clickableW = document.querySelector('.clickable-39');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player310');
+      var clickableW = document.querySelector('.clickable-310');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player311');
+      var clickableW = document.querySelector('.clickable-311');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+
+     document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player41');
+      var clickableW = document.querySelector('.clickable-41');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player42');
+      var clickableW = document.querySelector('.clickable-42');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player43');
+      var clickableW = document.querySelector('.clickable-43');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      // Get references to the sound player and the clickable "W" letter
+      var soundPlayer = document.getElementById('sound-player44');
+      var clickableW = document.querySelector('.clickable-44');
+      
+      // Add a click event listener to the clickable "W" letter
+      if (clickableW) {
+        clickableW.addEventListener('click', function () {
+          soundPlayer.play();
+        });
+      }
+
+      
+    });
+    
+    
+</script>
+
+
+</body>
+
+</html>
